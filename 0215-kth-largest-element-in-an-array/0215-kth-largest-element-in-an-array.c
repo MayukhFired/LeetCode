@@ -22,6 +22,7 @@ void minHeap(int heap[] , int size , int i){
     }
 }
 
+
 int findKthLargest(int* nums, int numsSize, int k) {
     int* heap = (int*)malloc(k * sizeof(int));
 
