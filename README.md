@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MayukhFired/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/MayukhFired/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/MayukhFired/LeetCode/tree/master/0486-predict-the-winner) |
+| [0493-reverse-pairs](https://github.com/MayukhFired/LeetCode/tree/master/0493-reverse-pairs) |
 | [0565-array-nesting](https://github.com/MayukhFired/LeetCode/tree/master/0565-array-nesting) |
 | [0605-can-place-flowers](https://github.com/MayukhFired/LeetCode/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MayukhFired/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -543,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/MayukhFired/LeetCode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/MayukhFired/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/MayukhFired/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
+| [0493-reverse-pairs](https://github.com/MayukhFired/LeetCode/tree/master/0493-reverse-pairs) |
 | [0633-sum-of-square-numbers](https://github.com/MayukhFired/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/MayukhFired/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/MayukhFired/LeetCode/tree/master/0704-binary-search) |
@@ -999,6 +1001,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/MayukhFired/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/MayukhFired/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0218-the-skyline-problem](https://github.com/MayukhFired/LeetCode/tree/master/0218-the-skyline-problem) |
+| [0493-reverse-pairs](https://github.com/MayukhFired/LeetCode/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/MayukhFired/LeetCode/tree/master/0912-sort-an-array) |
 | [0932-beautiful-array](https://github.com/MayukhFired/LeetCode/tree/master/0932-beautiful-array) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/MayukhFired/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1020,6 +1023,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/MayukhFired/LeetCode/tree/master/0218-the-skyline-problem) |
+| [0493-reverse-pairs](https://github.com/MayukhFired/LeetCode/tree/master/0493-reverse-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/MayukhFired/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/MayukhFired/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/MayukhFired/LeetCode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -1182,6 +1186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0218-the-skyline-problem](https://github.com/MayukhFired/LeetCode/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/MayukhFired/LeetCode/tree/master/0220-contains-duplicate-iii) |
+| [0493-reverse-pairs](https://github.com/MayukhFired/LeetCode/tree/master/0493-reverse-pairs) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/MayukhFired/LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/MayukhFired/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2336-smallest-number-in-infinite-set](https://github.com/MayukhFired/LeetCode/tree/master/2336-smallest-number-in-infinite-set) |
@@ -1260,6 +1265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/MayukhFired/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/MayukhFired/LeetCode/tree/master/0148-sort-list) |
+| [0493-reverse-pairs](https://github.com/MayukhFired/LeetCode/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/MayukhFired/LeetCode/tree/master/0912-sort-an-array) |
 ## Tournament Sort
 |  |
@@ -1341,6 +1347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/MayukhFired/LeetCode/tree/master/0218-the-skyline-problem) |
+| [0493-reverse-pairs](https://github.com/MayukhFired/LeetCode/tree/master/0493-reverse-pairs) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/MayukhFired/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/MayukhFired/LeetCode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/MayukhFired/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -1426,4 +1433,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/MayukhFired/LeetCode/tree/master/0218-the-skyline-problem) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/MayukhFired/LeetCode/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
