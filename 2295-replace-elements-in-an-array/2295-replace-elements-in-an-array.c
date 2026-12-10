@@ -26,6 +26,16 @@ bool hashAddItem(HashItem** obj , int key , int val) {
     return true;
 }
 
+bool hashSetItem(HashItem** obj , int key ,int val) {
+    HashItem* pEntry = hashFindItem(obj , key);
+    if(!pEntry) {
+        hashAddItem(obj ,key , val);
+    }else{
+        pEntry->val = val;
+    }
+    return true;
+}
+
 int hashGetItem(HashItem** obj , int key , int defaultValue) {
     HashItem* pEntry = hashFindItem(obj , key);
     if(!pEntry) {
@@ -44,26 +54,21 @@ void hashFree(HashItem** obj) {
 }
 
 int* arrayChange(int* nums, int numsSize, int** operations, int operationsSize, int* operationsColSize, int* returnSize) {
-    HashItem* pos = NULL;
-    for(int i = 0; i < numsSize; i++) {
-        hashAddItem(&pos , nums[i] , i);
-    }
-
-    for(int i = 0; i < operationsSize; i++) {
+    HashItem* trans = NULL;
+    for(int i = operationsSize - 1; i >= 0; i--) {
         int x = operations[i][0];
         int y = operations[i][1];
-        int idx = hashGetItem(&pos , x , 0);
-        HashItem* pEntry = hashFindItem(&pos , x);
-        if(pEntry) {
-            HASH_DEL(pos , pEntry);
-            free(pEntry);
-        }
-
-        nums[idx] = y;
-        hashAddItem(&pos , y , idx);
+        int val = hashFindItem(&trans , y) ? hashGetItem(&trans , y , y) : y;
+        hashSetItem(&trans , x , val);
     }
 
-    hashFree(&pos);
+    for(int i = 0; i < numsSize; i++) {
+        if(hashFindItem(&trans , nums[i])) {
+            nums[i] = hashGetItem(&trans , nums[i] , nums[i]);
+        }
+    }
+
+    hashFree(&trans);
     *returnSize = numsSize;
     return nums;
 }
