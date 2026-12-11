@@ -328,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/MayukhFired/LeetCode/tree/master/0399-evaluate-division) |
 | [0443-string-compression](https://github.com/MayukhFired/LeetCode/tree/master/0443-string-compression) |
 | [0459-repeated-substring-pattern](https://github.com/MayukhFired/LeetCode/tree/master/0459-repeated-substring-pattern) |
+| [0481-magical-string](https://github.com/MayukhFired/LeetCode/tree/master/0481-magical-string) |
 | [0482-license-key-formatting](https://github.com/MayukhFired/LeetCode/tree/master/0482-license-key-formatting) |
 | [0520-detect-capital](https://github.com/MayukhFired/LeetCode/tree/master/0520-detect-capital) |
 | [0649-dota2-senate](https://github.com/MayukhFired/LeetCode/tree/master/0649-dota2-senate) |
@@ -506,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/MayukhFired/LeetCode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/MayukhFired/LeetCode/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/MayukhFired/LeetCode/tree/master/0455-assign-cookies) |
+| [0481-magical-string](https://github.com/MayukhFired/LeetCode/tree/master/0481-magical-string) |
 | [0633-sum-of-square-numbers](https://github.com/MayukhFired/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/MayukhFired/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0905-sort-array-by-parity](https://github.com/MayukhFired/LeetCode/tree/master/0905-sort-array-by-parity) |
