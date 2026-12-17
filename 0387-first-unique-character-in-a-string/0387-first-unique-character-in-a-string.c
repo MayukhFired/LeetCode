@@ -9,5 +9,6 @@ int firstUniqChar(char* s) {
             return i;
         }
     }
+    free(freq);
     return -1;
 }
