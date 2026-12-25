@@ -643,6 +643,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/MayukhFired/LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MayukhFired/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/MayukhFired/LeetCode/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/MayukhFired/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/MayukhFired/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/MayukhFired/LeetCode/tree/master/0877-stone-game) |
 | [0932-beautiful-array](https://github.com/MayukhFired/LeetCode/tree/master/0932-beautiful-array) |
@@ -700,6 +701,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/MayukhFired/LeetCode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/MayukhFired/LeetCode/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/MayukhFired/LeetCode/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/MayukhFired/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/MayukhFired/LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1386-cinema-seat-allocation](https://github.com/MayukhFired/LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/MayukhFired/LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -1157,6 +1159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/MayukhFired/LeetCode/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/MayukhFired/LeetCode/tree/master/0547-number-of-provinces) |
 | [0565-array-nesting](https://github.com/MayukhFired/LeetCode/tree/master/0565-array-nesting) |
+| [0672-bulb-switcher-ii](https://github.com/MayukhFired/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/MayukhFired/LeetCode/tree/master/0841-keys-and-rooms) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/MayukhFired/LeetCode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/MayukhFired/LeetCode/tree/master/1202-smallest-string-with-swaps) |
@@ -1180,6 +1183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/MayukhFired/LeetCode/tree/master/0301-remove-invalid-parentheses) |
 | [0399-evaluate-division](https://github.com/MayukhFired/LeetCode/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/MayukhFired/LeetCode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/MayukhFired/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/MayukhFired/LeetCode/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/MayukhFired/LeetCode/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/MayukhFired/LeetCode/tree/master/1096-brace-expansion-ii) |
